@@ -15,8 +15,8 @@
         "image": "shopify://shop_images/IMG_4454.jpg",
         "image_asset": "kw-light-blue-house.jpg",
         "min_height": 92,
-        "eyebrow": "Permanent Lighting & Solar — Salt Lake City & Utah County",
-        "heading": "Permanent lighting that makes your Utah home stand out.",
+        "eyebrow": "Permanent Lighting & Solar — Utah, Ohio & West Virginia",
+        "heading": "Permanent lighting that makes your home stand out.",
         "subheading": "Architectural lighting, holiday lighting, solar system care, attic fans and Critter Guard — installed once, controlled forever from your phone.",
         "primary_label": "Get my free estimate",
         "primary_link": "/pages/estimate",
@@ -24,13 +24,13 @@
         "secondary_link": "tel:3854062335",
         "show_marquee": true,
         "marquee_text": "Licensed & Insured Crews",
-        "marquee_area_text": "Serving Salt Lake City, Utah County & the Wasatch Front",
+        "marquee_area_text": "Serving Utah, Ohio & West Virginia",
         "season_mode": "auto",
-        "eyebrow_lighting": "Permanent Architectural Lighting — Utah",
-        "heading_lighting": "Permanent architectural lighting that makes your Utah home stand out.",
+        "eyebrow_lighting": "Permanent Architectural Lighting — Utah, Ohio & West Virginia",
+        "heading_lighting": "Permanent architectural lighting that makes your home stand out.",
         "subheading_lighting": "Warm architectural light every night, and any color you want for the holidays, Halloween or game day. Installed once into the roofline, controlled from your phone, and it never comes down.",
-        "eyebrow_solar": "Solar Attic Fans & Solar Care — Utah",
-        "heading_solar": "A cooler Utah home, powered by your own roof.",
+        "eyebrow_solar": "Solar Attic Fans & Solar Care — Utah, Ohio & West Virginia",
+        "heading_solar": "A cooler home, powered by your own roof.",
         "subheading_solar": "Solar attic fans that pull trapped heat out before it reaches your AC, plus panel cleaning, Critter Guard and care for the solar system you already own."
       }
     },
@@ -214,9 +214,9 @@
         "inset_caption": "Three stories up",
         "inset_alt": "Boom lift raised to the top gable of the building during the install",
         "inset_rotation": 4,
-        "eyebrow": "Featured project — Syracuse, Utah",
+        "eyebrow": "Featured project — Syracuse, UT",
         "heading": "Our biggest install yet.",
-        "body": "A three-story commercial building, lit from the stone gables to the turret. Two boom lifts, a Utah January, and the same app-controlled lighting we put on homes.",
+        "body": "A three-story commercial building, lit from the stone gables to the turret. Two boom lifts, a cold January, and the same app-controlled lighting we put on homes.",
         "primary_label": "See the project",
         "primary_link": "/pages/commercial-permanent-lighting",
         "secondary_label": "Light my building",
@@ -357,11 +357,11 @@
       "settings": {
         "raised": true,
         "eyebrow": "Where we work",
-        "heading": "Where we work in Utah",
-        "body": "<p>We run our own crews across the Wasatch Front. If your town is not on this list, call or text us anyway — we will tell you straight whether we can get to you. We also work the Mid-Ohio Valley: <a href=\"/pages/mid-ohio-valley\">see our Ohio &amp; West Virginia service area</a>.</p>",
+        "heading": "Where we work",
+        "body": "<p>We run our own crews across Utah, Ohio and West Virginia. If your town is not on this list, call or text us anyway — we will tell you straight whether we can get to you.</p>",
         "cities": "",
         "links_label": "More from Kilowash",
-        "markets": "first"
+        "markets": "all"
       },
       "blocks": {
         "link_1": {
@@ -404,7 +404,7 @@
       "type": "kw-google-reviews",
       "settings": {
         "eyebrow": "Verified on Google",
-        "heading": "5.0 stars from Utah homeowners.",
+        "heading": "5.0 stars from real homeowners.",
         "rating": "5.0",
         "count": "30 Google reviews",
         "profile_url": ""
